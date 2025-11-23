@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D'wyngs - Premium Graphic Design Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container nav-content">
+            <a href="#home" class="logo gold-text">
+                <img src="assets/logo-icon.png" alt="D'wyngs Logo" class="nav-logo"> 
+                D'wyngs
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#about-us">About Us</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <i class="fas fa-bars menu-toggle"></i>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="container fade-in">
+            <p class="tagline">Creative | Premium | Bespoke</p>
+            <h1 class="main-heading">Crafting Visual <br> Excellence **D'wyngs**</h1>
+            <div class="cta-group">
+                <button class="gold-btn" id="login-modal-btn">Client Login</button>
+                <a href="#order-form" class="white-btn">Start A Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-us" class="content-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>Our Foundation</span> The D'wyngs **Story**</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Established in 2010, D'wyngs is a boutique creative studio dedicated to delivering visuals that elevate brands. We blend artistic vision with technical precision to produce work that is both stunning and strategically effective for high-stakes campaigns.</p>
+                    <p>Our commitment to quality, bespoke craftsmanship, and client-centric approach sets us apart in the creative landscape. We specialize in transforming complex ideas into compelling visual narratives.</p>
+                    <ul class="key-points">
+                        <li><i class="fas fa-check-circle"></i> High-End Retouching & Compositing</li>
+                        <li><i class="fas fa-check-circle"></i> Custom Brand Identity Design</li>
+                        <li><i class="fas fa-check-circle"></i> Global Client Portfolio & Experience</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="assets/studio-image.jpg" alt="D'wyngs Studio Interior" onerror="this.onerror=null;this.src='https://via.placeholder.com/500x400/020b23/d4af37?text=Studio+Visual'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="slider-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>Featured Works</span> Signature **Portfolio**</h2>
+            <div class="slider-wrapper">
+                <div class="slider-container" id="portfolio-slider">
+                    </div>
+                <div class="slider-controls">
+                    <button id="prev-portfolio-slider"><i class="fas fa-chevron-left"></i></button>
+                    <button id="next-portfolio-slider"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="stats-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>Key Metrics</span> Our **Achievements**</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-trophy"></i>
+                    <div class="counter" data-target="15">0</div>
+                    <p>Awards Won</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <div class="counter" data-target="450">0</div>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-project-diagram"></i>
+                    <div class="counter" data-target="980">0</div>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-globe-americas"></i>
+                    <div class="counter" data-target="22">0</div>
+                    <p>Countries Served</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-we-work" class="workflow-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>Our Process</span> How We **Work**</h2>
+            <div class="workflow-grid">
+                <div class="step-card">
+                    <span class="step-number">01</span>
+                    <h3>Discovery & Brief</h3>
+                    <p>Detailed consultation to define goals, audience, and the desired visual outcome.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">02</span>
+                    <h3>Strategy & Concept</h3>
+                    <p>Developing mood boards, initial sketches, and precise technical execution plans.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">03</span>
+                    <h3>Production & Refinement</h3>
+                    <p>High-end creation, followed by collaborative client review and detailed revisions.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">04</span>
+                    <h3>Delivery & Launch</h3>
+                    <p>Final assets delivered in all necessary formats, ready for high-impact deployment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="customer-reviews" class="slider-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>Trusted Feedback</span> Customer **Reviews**</h2>
+            <div class="slider-wrapper">
+                <div class="slider-container" id="reviews-slider">
+                    </div>
+                <div class="slider-controls">
+                    <button id="prev-reviews-slider"><i class="fas fa-chevron-left"></i></button>
+                    <button id="next-reviews-slider"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="services" class="services-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>Core Offerings</span> Our **Graphic Services**</h2>
+            <div class="services-grid">
+                <div class="service-card" data-service-name="Brand Identity">
+                    <i class="fas fa-palette"></i>
+                    <h3>Brand Identity</h3>
+                    <p>Logo, stationery, style guides, and complete visual language creation.</p>
+                    <button class="gold-btn view-service-btn">View Service</button>
+                </div>
+                <div class="service-card" data-service-name="Digital Retouching">
+                    <i class="fas fa-photo-video"></i>
+                    <h3>Digital Retouching</h3>
+                    <p>High-end photo editing, compositing, and complex image manipulation.</p>
+                    <button class="gold-btn view-service-btn">View Service</button>
+                </div>
+                <div class="service-card" data-service-name="Web & UI/UX Design">
+                    <i class="fas fa-desktop"></i>
+                    <h3>Web & UI/UX Design</h3>
+                    <p>Designing interfaces for websites and applications with user experience in mind.</p>
+                    <button class="gold-btn view-service-btn">View Service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="print-services" class="workflow-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>Physical Media</span> Our Graphic **+ Print Services**</h2>
+            <div class="services-grid">
+                <div class="step-card" data-service-name="Packaging Design">
+                    <i class="fas fa-box"></i>
+                    <h3>Packaging Design</h3>
+                    <p>Creative and technical design for consumer product packaging and boxes.</p>
+                    <button class="gold-btn view-service-btn">View Service</button>
+                </div>
+                <div class="step-card" data-service-name="Brochures & Catalogs">
+                    <i class="fas fa-book-open"></i>
+                    <h3>Brochures & Catalogs</h3>
+                    <p>High-fidelity layout, color correction, and print preparation for large runs.</p>
+                    <button class="gold-btn view-service-btn">View Service</button>
+                </div>
+                <div class="step-card" data-service-name="Large Format & POS">
+                    <i class="fas fa-tv"></i>
+                    <h3>Large Format & POS</h3>
+                    <p>Billboards, event banners, and point-of-sale materials with print optimization.</p>
+                    <button class="gold-btn view-service-btn">View Service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="our-studio" class="content-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>The Environment</span> Our **Studio** Philosophy</h2>
+            <div class="about-grid reverse-grid">
+                <div class="about-text">
+                    <p>Our studio is designed to foster creativity and collaboration. We use cutting-edge hardware and software to ensure technical excellence in every pixel. This focus on premium tools guarantees the highest quality output for all our clients.</p>
+                    <p>We operate 24/7 across time zones to meet global demands, backed by a robust and secure infrastructure for file handling and project management.</p>
+                </div>
+                <div class="about-image">
+                    <img src="assets/studio-interior-2.jpg" alt="D'wyngs Studio Setup" onerror="this.onerror=null;this.src='https://via.placeholder.com/500x400/020b23/d4af37?text=Technical+Setup'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="our-team" class="team-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>The Professionals</span> Meet Our **Team**</h2>
+            <div class="team-grid">
+                <div class="team-member-card">
+                    <img src="assets/team-member-1.jpg" alt="Team Member 1" onerror="this.onerror=null;this.src='https://via.placeholder.com/150/020b23?text=A'">
+                    <h3>Alex Gold</h3>
+                    <p class="gold-text">Creative Director</p>
+                    <p>Visionary leading all branding and identity projects.</p>
+                </div>
+                <div class="team-member-card">
+                    <img src="assets/team-member-2.jpg" alt="Team Member 2" onerror="this.onerror=null;this.src='https://via.placeholder.com/150/020b23?text=B'">
+                    <h3>Sarah Lee</h3>
+                    <p class="gold-text">Lead Retoucher</p>
+                    <p>Expert in high-end photo manipulation and compositing.</p>
+                </div>
+                <div class="team-member-card">
+                    <img src="assets/team-member-3.jpg" alt="Team Member 3" onerror="this.onerror=null;this.src='https://via.placeholder.com/150/020b23?text=C'">
+                    <h3>Mark Chen</h3>
+                    <p class="gold-text">Print Specialist</p>
+                    <p>Ensures flawless execution of all large-format print media.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="form-section">
+        <div class="container fade-in">
+            <h2 class="section-heading"><span>General Inquiry</span> **Contact Form**</h2>
+            <form id="contact-form" class="form-layout">
+                <div class="form-group full-width">
+                    <label for="contact-name">Your Name</label>
+                    <input type="text" id="contact-name" required>
+                </div>
+                <div class="form-group full-width">
+                    <label for="contact-email">Email Address</label>
+                    <input type="email" id="contact-email" required>
+                </div>
+                <div class="form-group full-width">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" rows="5" placeholder="Tell us about your project or question." required></textarea>
+                </div>
+                <div class="form-group full-width" style="text-align: center;">
+                    <button type="submit" class="gold-btn">Send Message</button>
+                    <p class="form-status" id="contact-status"></p>
+                </div>
+            </form>
+        </div>
+    </section>
+    
+    <section id="order-form" class="form-section dark-form-bg">
+        <div class="container fade-in">
+            <h2 class="section-heading" id="order-form-heading"><span>Start Here</span> **Advance Order Form**</h2>
+            <form id="project-form" class="form-layout">
+                <div class="form-group">
+                    <label for="order-name">Your Name</label>
+                    <input type="text" id="order-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="order-email">Email Address</label>
+                    <input type="email" id="order-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="order-service-type">Desired Service</label>
+                    <select id="order-service-type" required>
+                        <option value="">-- Select a Service --</option>
+                        <option value="Brand Identity">Brand Identity</option>
+                        <option value="Digital Retouching">Digital Retouching</option>
+                        <option value="Web & UI/UX Design">Web & UI/UX Design</option>
+                        <option value="Packaging Design">Packaging Design</option>
+                        <option value="Brochures & Catalogs">Brochures & Catalogs</option>
+                        <option value="Large Format & POS">Large Format & POS</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="order-advance">Advance Payment (USD)</label>
+                    <input type="number" id="order-advance" placeholder="Min. 500 USD" min="500" required>
+                </div>
+                <div class="form-group full-width">
+                    <label for="order-details">Project Details & Deadline</label>
+                    <textarea id="order-details" rows="5" placeholder="Describe your project, reference examples, and deadline." required></textarea>
+                </div>
+                <div class="form-group full-width" style="text-align: center;">
+                    <button type="submit" class="gold-btn">Place Advance Order</button>
+                    <p class="form-status" id="order-status"></p>
+                </div>
+            </form>
+
+            <div class="order-tracking-box">
+                <h3 class="gold-text">Track Your Order</h3>
+                <input type="text" id="order-id" placeholder="Enter Order ID">
+                <button class="gold-btn" id="track-order-btn">Track Order</button>
+                <p class="form-status" id="tracking-status"></p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="cta-contact">
+        <div class="container">
+            <h2 class="section-heading" style="color: var(--color-white);">Ready for **Excellence**?</h2>
+            <div class="cta-info-grid">
+                <div class="cta-info-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Us</h3>
+                    <p>project@dwings.com</p>
+                </div>
+                <div class="cta-info-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Today</h3>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+                <div class="cta-info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Studio</h3>
+                    <p>101 Creative Blvd, Metropolis</p>
+                </div>
+                <div class="footer-links">
+                <a href="return-policy.html">Return Policy</a> | 
+                <a href="refund-policy.html">Refund Policy</a> | 
+                <a href="privacy-policy.html">Privacy Policy</a> | 
+                <a href="disclaimer.html">Disclaimer</a>
+            </div>
+            </div>
+            <p class="copyright-text">&copy; 2025 D'wyngs Creative Studio. All rights reserved.</p>
+        </div>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content small-modal">
+            <span class="close-btn">&times;</span>
+            <h3 class="modal-heading gold-text">Client Login</h3>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="gold-btn full-width">Login to Dashboard</button>
+                <p class="form-status" id="login-status"></p>
+            </form>
+            <p class="login-note">For Admin access, use the designated login.</p>
+        </div>
+    </div>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content large-modal">
+            <span class="close-btn">&times;</span>
+            <h3 class="modal-heading gold-text" id="modal-heading">Project Title</h3>
+            <div class="project-details-grid">
+                <div class="project-image">
+                    <img id="modal-image" src="" alt="Project Visual">
+                </div>
+                <div class="project-info">
+                    <h4>Category: <span id="modal-category" class="gold-text"></span></h4>
+                    <p id="modal-description"></p>
+                    <p> **Completed:** <span id="modal-year">2024</span></p>
+                    <div class="switch-link">
+                        <a href="#order-form" class="gold-btn inquire-btn">Inquire About This Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="service-detail-modal" class="modal">
+        <div class="modal-content large-modal">
+            <span class="close-btn">&times;</span>
+            <h3 class="modal-heading gold-text" id="service-modal-heading">Service Title</h3>
+            <div class="project-details-grid">
+                <div class="project-info full-width">
+                    <h4 class="gold-text">Overview</h4>
+                    <p id="service-modal-description" style="color: var(--color-text-grey);"></p>
+                    <h4 class="gold-text" style="margin-top: 20px;">Key Deliverables</h4>
+                    <ul id="service-modal-deliverables" class="key-points" style="text-align: left;"></ul>
+                    <div class="switch-link" style="margin-top: 30px;">
+                        <button class="gold-btn prefill-order-btn">Start Project with this Service</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="review-modal" class="modal">
+        <div class="modal-content small-modal">
+            <span class="close-btn">&times;</span>
+            <h3 class="modal-heading gold-text">Full Review</h3>
+            <p id="full-review-text"></p>
+            <div class="client-info">
+                <h4>- <span id="review-client"></span></h4>
+                <p class="gold-text" id="review-position"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

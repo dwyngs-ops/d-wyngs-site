@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D'wyngs | Admin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <h2 class="logo gold-text">D'wyngs Admin</h2>
+            <nav>
+                <ul>
+                    <li class="active"><i class="fas fa-chart-line"></i> Overview</li>
+                    <li><i class="fas fa-clipboard-list"></i> Orders (2 New)</li>
+                    <li><i class="fas fa-inbox"></i> Messages (5 Unread)</li>
+                    <li><i class="fas fa-users"></i> Clients</li>
+                    <li><i class="fas fa-tools"></i> Settings</li>
+                    <li id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Dashboard Overview</h1>
+                <div class="user-info">
+                    <span>Welcome, Admin User</span>
+                </div>
+            </header>
+
+            <section class="metrics-grid">
+                <div class="metric-card gold-border">
+                    <i class="fas fa-usd-circle"></i>
+                    <h3>Monthly Revenue</h3>
+                    <p class="metric-value">$15,450</p>
+                </div>
+                <div class="metric-card">
+                    <i class="fas fa-tasks"></i>
+                    <h3>Active Projects</h3>
+                    <p class="metric-value">12</p>
+                </div>
+                <div class="metric-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Avg. Completion Time</h3>
+                    <p class="metric-value">9 Days</p>
+                </div>
+                <div class="metric-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Client Rating</h3>
+                    <p class="metric-value">4.9/5</p>
+                </div>
+            </section>
+
+            <section class="recent-activity">
+                <h2>Recent Orders & Inquiries</h2>
+                <table id="recent-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Client Name</th>
+                            <th>Service</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>

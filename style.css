@@ -1,0 +1,698 @@
+/* ------------------------------------------- */
+/* 1. Global Reset & Variables (Premium Gold Theme) */
+/* ------------------------------------------- */
+:root {
+    --color-dark-navy: #020b23; /* Dark Navy Blue Background */
+    --color-deep-blue: #02091f; /* Slightly darker for card contrast */
+    --color-white: #ffffff;
+    --color-gold: #d4af37; /* Rich Gold Highlights & Buttons */
+    --color-text-grey: #a0a0a0;
+    --font-heading: 'Georgia', serif;
+    --font-body: 'Arial', sans-serif;
+    --spacing-large: 100px;
+    --spacing-medium: 50px;
+    --spacing-small: 25px;
+    --transition-speed: 0.3s;
+    --border-radius-card: 8px; /* Consistent rounded corners */
+    --shadow-premium: 0 5px 25px rgba(0, 0, 0, 0.6); /* Deep, luxurious shadow */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-dark-navy);
+    color: var(--color-white);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-small);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+section {
+    padding: var(--spacing-large) 0;
+}
+
+h2.section-heading {
+    font-size: 2.8rem;
+    margin-bottom: var(--spacing-medium);
+    text-align: center;
+}
+
+h2.section-heading span {
+    color: var(--color-text-grey);
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+h2.section-heading strong, .main-heading strong {
+    color: var(--color-gold);
+    font-weight: inherit;
+}
+
+p {
+    color: var(--color-text-grey);
+}
+
+a {
+    color: var(--color-white);
+    text-decoration: none;
+    transition: color var(--transition-speed);
+}
+
+a:hover {
+    color: var(--color-gold);
+}
+
+.gold-text {
+    color: var(--color-gold) !important;
+}
+
+/* ------------------------------------------- */
+/* 2. Header & Navigation */
+/* ------------------------------------------- */
+
+header {
+    background-color: rgba(2, 11, 35, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-small) 0;
+}
+
+/* --- Header & Navigation Adjustments for Logo --- */
+
+.logo {
+    display: flex;
+    align-items: center; /* Vertically align the image and text */
+    gap: 8px; /* Spacing between the logo and the text */
+}
+
+.nav-logo {
+    height: 30px; /* Set the height of the logo icon */
+    width: auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: var(--spacing-medium);
+}
+nav a.active::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: var(--color-gold);
+}
+
+/* ------------------------------------------- */
+/* 3. Hero Section */
+/* ------------------------------------------- */
+
+.hero-section {
+    background-image: url('assets/hero-bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding: 200px 0;
+    text-align: center;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(2, 11, 35, 0.85); 
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--color-gold);
+}
+
+.main-heading {
+    font-size: 4.8rem;
+    margin-bottom: var(--spacing-medium);
+}
+
+.cta-group {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-small);
+    margin-top: var(--spacing-medium);
+}
+
+/* ------------------------------------------- */
+/* 4. Buttons, Cards & Forms */
+/* ------------------------------------------- */
+
+.gold-btn, .white-btn {
+    padding: 12px 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all var(--transition-speed) ease-in-out;
+    border-radius: 4px;
+    border: 2px solid var(--color-gold);
+}
+
+.gold-btn {
+    background-color: var(--color-gold);
+    color: var(--color-dark-navy);
+}
+
+.gold-btn:hover {
+    background-color: transparent;
+    color: var(--color-gold);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+}
+
+.white-btn {
+    background-color: transparent;
+    color: var(--color-white);
+    border-color: var(--color-white);
+}
+
+.white-btn:hover {
+    background-color: var(--color-white);
+    color: var(--color-dark-navy);
+    border-color: var(--color-white);
+}
+
+/* Form Styling */
+.form-section {
+    background-color: var(--color-deep-blue);
+}
+.dark-form-bg {
+    background-color: var(--color-dark-navy);
+}
+.form-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-medium);
+    max-width: 800px;
+    margin: 0 auto;
+}
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+input[type="text"], input[type="email"], input[type="password"], input[type="number"], textarea, select {
+    padding: 15px;
+    border: 1px solid var(--color-text-grey);
+    background-color: var(--color-deep-blue);
+    color: var(--color-white);
+    font-size: 1rem;
+    border-radius: var(--border-radius-card);
+    width: 100%;
+}
+input:focus, textarea:focus, select:focus {
+    border-color: var(--color-gold);
+    outline: none;
+    box-shadow: 0 0 5px rgba(212, 175, 55, 0.7);
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--color-gold);
+    font-weight: 600;
+}
+.form-status {
+    margin-top: 15px;
+    font-weight: bold;
+}
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Order Tracking Box */
+.order-tracking-box {
+    text-align: center;
+    max-width: 600px;
+    margin: var(--spacing-large) auto 0;
+    padding-top: var(--spacing-medium);
+    border-top: 1px dashed var(--color-text-grey);
+}
+.order-tracking-box input {
+    display: inline-block;
+    width: 60%;
+    margin-right: 10px;
+}
+.order-tracking-box h3 {
+    margin-bottom: 20px;
+}
+/* Adjust button width for tracking */
+.order-tracking-box .gold-btn {
+    width: 30%;
+    padding: 15px 10px;
+    vertical-align: top;
+}
+
+/* Card General Style */
+.service-card, .step-card, .stat-card, .team-member-card, .cta-info-card {
+    background-color: var(--color-deep-blue);
+    padding: var(--spacing-medium);
+    border-radius: var(--border-radius-card); 
+    text-align: center;
+    transition: all var(--transition-speed);
+    box-shadow: var(--shadow-premium);
+}
+.service-card:hover, .step-card:hover, .team-member-card:hover, .cta-info-card:hover {
+    background-color: var(--color-dark-navy);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+}
+.service-card i, .step-card i, .stat-card i, .cta-info-card i {
+    font-size: 3rem;
+    color: var(--color-gold);
+    margin-bottom: 15px;
+}
+.service-card h3, .step-card h3 {
+    color: var(--color-white);
+    margin-bottom: 10px;
+}
+.service-card .view-service-btn, .step-card .view-service-btn {
+    margin-top: 20px;
+    padding: 8px 20px;
+    font-size: 0.9rem;
+}
+
+/* ------------------------------------------- */
+/* 5. Grid Layouts */
+/* ------------------------------------------- */
+
+.about-grid, .cta-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+.about-grid.reverse-grid {
+    direction: rtl; /* Flip visual order */
+}
+.about-grid.reverse-grid > * {
+    direction: ltr; /* Ensure content remains left-to-right */
+}
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: var(--border-radius-card);
+}
+.key-points {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+.key-points li {
+    margin-bottom: 10px;
+}
+.key-points i {
+    color: var(--color-gold);
+    margin-right: 10px;
+}
+
+.services-grid, .workflow-grid, .stats-grid, .team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-medium);
+}
+.services-section .services-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 services in core section */
+}
+.workflow-section .services-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 services in print section */
+}
+
+/* Workflow Step Cards */
+.step-number {
+    font-size: 4rem;
+    color: var(--color-gold);
+    opacity: 0.15;
+    display: block;
+    line-height: 1;
+}
+
+/* Team Cards */
+.team-member-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--color-gold);
+    margin-bottom: 15px;
+}
+.team-member-card p {
+    font-size: 0.9rem;
+}
+
+/* ------------------------------------------- */
+/* 6. Sliders (Portfolio & Reviews) */
+/* ------------------------------------------- */
+
+.slider-wrapper {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+}
+.slider-container {
+    display: flex;
+    overflow: hidden;
+    scroll-behavior: smooth;
+    gap: var(--spacing-medium);
+    padding: 10px 0;
+}
+.portfolio-item {
+    min-width: calc(33.33% - 27px); /* Shows 3 items */
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--border-radius-card); 
+    box-shadow: var(--shadow-premium);
+}
+.portfolio-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease-in-out;
+}
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(2, 11, 35, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+    text-align: center;
+}
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+.portfolio-overlay h4 {
+    color: var(--color-gold);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.review-card {
+    min-width: calc(50% - 25px); /* Shows 2 items */
+    flex-shrink: 0;
+    background-color: var(--color-deep-blue);
+    padding: var(--spacing-medium);
+    border-left: 5px solid var(--color-gold);
+    box-shadow: var(--shadow-premium);
+    text-align: left;
+    position: relative;
+    border-radius: var(--border-radius-card);
+}
+.review-card .quote-icon {
+    font-size: 2rem;
+    color: var(--color-gold);
+    margin-bottom: 10px;
+}
+.client-info {
+    margin-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 10px;
+}
+.review-card h4 {
+    color: var(--color-white);
+    margin-bottom: 5px;
+}
+.read-more {
+    color: var(--color-gold);
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 10px;
+}
+
+.slider-controls {
+    margin-top: var(--spacing-medium);
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.slider-controls button {
+    background: var(--color-deep-blue);
+    color: var(--color-gold);
+    border: 1px solid var(--color-gold);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    transition: background-color var(--transition-speed);
+}
+.slider-controls button:hover {
+    background: var(--color-gold);
+    color: var(--color-dark-navy);
+}
+
+/* ------------------------------------------- */
+/* 7. Modals */
+/* ------------------------------------------- */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.9);
+    animation: fadeIn var(--transition-speed);
+}
+.modal-content {
+    background-color: var(--color-deep-blue);
+    margin: 10% auto;
+    padding: var(--spacing-medium);
+    border: 1px solid var(--color-gold);
+    border-radius: var(--border-radius-card);
+    box-shadow: 0 5px 30px rgba(212, 175, 55, 0.6);
+    position: relative;
+    animation: slideDown var(--transition-speed);
+}
+.small-modal {
+    max-width: 400px;
+}
+.large-modal {
+    max-width: 800px;
+}
+.close-btn {
+    color: var(--color-text-grey);
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.close-btn:hover, .close-btn:focus {
+    color: var(--color-gold);
+}
+.project-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-medium);
+    margin-top: 20px;
+}
+/* For Service Modal where we only have info */
+.project-info.full-width {
+    grid-column: 1 / -1;
+}
+
+.project-image img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius-card);
+}
+.project-info p {
+    margin-bottom: 15px;
+}
+.project-info h4 {
+    margin-bottom: 10px;
+}
+/* FIXED: Button styling in modal */
+.project-info .inquire-btn, .project-info .prefill-order-btn {
+    text-decoration: none;
+    border: 2px solid var(--color-gold);
+    background-color: var(--color-gold);
+    color: var(--color-dark-navy);
+    padding: 12px 30px;
+    font-size: 1rem;
+    display: inline-block;
+    transition: all var(--transition-speed);
+    cursor: pointer;
+}
+.project-info .inquire-btn:hover, .project-info .prefill-order-btn:hover {
+    background-color: transparent;
+    color: var(--color-gold);
+}
+
+/* ------------------------------------------- */
+/* 8. Animations */
+/* ------------------------------------------- */
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+@keyframes slideDown {
+    from {transform: translateY(-50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fade-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ------------------------------------------- */
+/* 9. Footer & Responsiveness */
+/* ------------------------------------------- */
+
+footer {
+    background-color: var(--color-deep-blue);
+    padding: var(--spacing-large) 0 var(--spacing-medium);
+    text-align: center;
+    border-top: 3px solid var(--color-gold);
+}
+.copyright-text {
+    margin-top: 50px;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 1024px) {
+    .services-grid, .workflow-grid, .stats-grid, .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-small);
+    }
+    .about-grid, .cta-info-grid, .project-details-grid {
+        grid-template-columns: 1fr;
+    }
+    .about-grid.reverse-grid {
+        direction: ltr; /* Remove reverse on mobile */
+    }
+    .about-grid.reverse-grid > * {
+        direction: ltr;
+    }
+    .hero-section {
+        padding: 100px 0;
+    }
+    .main-heading {
+        font-size: 3rem;
+    }
+    .portfolio-item {
+        min-width: calc(50% - 15px); /* Show 2 items on tablet */
+    }
+    .review-card {
+        min-width: 90%; /* Show 1 item on tablet */
+    }
+}
+@media (max-width: 768px) {
+    .services-grid, .workflow-grid, .stats-grid, .team-grid, .cta-info-grid {
+        grid-template-columns: 1fr;
+    }
+    .nav-content nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background-color: var(--color-dark-navy);
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+    }
+    .nav-content nav.active {
+        display: block;
+    }
+    .nav-content nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    .menu-toggle {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+    .cta-group {
+        flex-direction: column;
+        gap: 15px;
+        /* --- New Footer Links Styling --- */
+.footer-links {
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+.footer-links a {
+    color: var(--color-text-grey);
+    padding: 0 10px;
+    border-right: 1px solid var(--color-text-grey);
+    transition: color var(--transition-speed);
+}
+.footer-links a:last-child {
+    border-right: none;
+}
+.footer-links a:hover {
+    color: var(--color-gold);
+}
+    }
+    .order-tracking-box input, .order-tracking-box .gold-btn {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    .form-layout {
+        grid-template-columns: 1fr;
+    }
+}
